@@ -1,0 +1,126 @@
+local Rayfield = loadstring(game:HttpGet('https://raw.githubusercontent.com/SiriusSoftwareLtd/Rayfield/main/source.lua'))()
+getgenv().SecureMode = true
+
+local Window = Rayfield:CreateWindow({
+	Name = "Blade Ball - Nebula Special",
+	LoadingTitle = "Blade Ball - Nebula Special",
+	LoadingSubtitle = "Brought to you by Nebula, made for blockstein",
+})
+local Tab = Window:CreateTab("Main GUI's")
+local Section = Tab:CreateSection("Blade Ball Main GUI's")
+local Label = Tab:CreateLabel("Thanks for using Nebula Special")
+
+local Button = Tab:CreateButton({
+	Name = "#1 - Nebula Hub",
+	Callback = function()
+loadstring(game:HttpGet("https://github.com/SadlekAski/Scripts/raw/main/Blade%20Ball/Equip%20any%20ability.lua"))()
+	end,
+})
+
+local Button = Tab:CreateButton({
+	Name = "OP - W-nebula Hub",
+	Callback = function()
+getgenv().Mode = "AI" -- "AimOnly","Rage", "AI"
+getgenv().ForceWin = false --100% Win Need Telekenis
+getgenv().AutoUseSkill = true
+getgenv().BaseVelocity = 0 --Base On The Server, IDK Where To Get it It Should Be 4-6 Or 0 (Old Server)
+getgenv().BasePredictVelocity = 3.4 -- Should be From 3-3.5 Work Good With 3 If Old Server
+getgenv().VisualizePath = true -- false //
+getgenv().AutoSpamClickDetect = true -- Spam Click If Near Other Player
+getgenv().CloseRangeAttack = true -- Just Move Forward To The Last Character
+getgenv().AutoGetVelocity = false -- Need The Ball To Be Stopped
+getgenv().AutoClickKeyBind = "X" -- Need The Ball To Be Stopped
+
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/fd07660d92cb26891e9acfab9f0c6ba4.lua"))()
+	end,
+})
+
+local Button = Tab:CreateButton({
+	Name = "NEW - Nebula Hub",
+	Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/nqxlOfc/Loaders/main/Blade_Ball.lua"))()
+	end,
+})
+
+local Button = Tab:CreateButton({
+	Name = "Nebula Hub",
+	Callback = function()
+local UILib = loadstring(game:HttpGet('https://raw.githubusercontent.com/StepBroFurious/Script/main/HydraHubUi.lua'))()
+local Window = UILib.new("Blade Ball", game.Players.LocalPlayer.UserId, "NXT. Member")
+local Category1 = Window:Category("Main", "http://www.roblox.com/asset/?id=8395621517")
+local SubButton1 = Category1:Button("Combat", "http://www.roblox.com/asset/?id=8395747586")
+local Section1 = SubButton1:Section("Section", "Left")
+Section1:Button({
+Title = "Circle Parry",
+ButtonName = "Start",
+Description = "X to stop",
+}, function(value)
+getgenv().visualizer = true
+loadstring(game:HttpGet("https://raw.githubusercontent.com/1f0yt/community/main/RedCircleBlock"))()
+end)
+Section1:Button({
+Title = "AI Parry",
+ButtonName = "Start",
+Description = "AI",
+}, function(value)
+getgenv().Mode = "AI" -- "AimOnly","Rage", "AI"
+getgenv().ForceWin = false --100% Win Need Telekenis
+getgenv().AutoUseSkill = true
+getgenv().BaseVelocity = 0 --Base On The Server, IDK Where To Get it It Should Be 4-6 Or 0 (Old Server)
+getgenv().BasePredictVelocity = 3.4 -- Should be From 3-3.5 Work Good With 3 If Old Server
+getgenv().VisualizePath = true -- false //
+getgenv().AutoSpamClickDetect = true -- Spam Click If Near Other Player
+getgenv().CloseRangeAttack = true -- Just Move Forward To The Last Character
+getgenv().AutoGetVelocity = false -- Need The Ball To Be Stopped
+getgenv().AutoClickKeyBind = "X" -- Need The Ball To Be Stopped
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/fd07660d92cb26891e9acfab9f0c6ba4.lua"))()
+end)
+	end,
+})
+
+local Button = Tab:CreateButton({
+	Name = "Nebula Hub",
+	Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Synergy-Networks/products/main/ProjectNova/loader.lua",true))()
+	end,
+})
+
+local Button = Tab:CreateButton({
+	Name = "Nebula Hub",
+	Callback = function()
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/romkich09/Ball/main/Balde")))()
+	end,
+})
+
+local Button = Tab:CreateButton({
+	Name = "Nebula Hub",
+	Callback = function()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/R3TH-PRIV/R3THPRIV/main/loader.lua'))()
+	end,
+})
+
+local Button = Tab:CreateButton({
+	Name = "Nebula Hub",
+	Callback = function()
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/zeuise0002/SSSWWW222/main/README.md")))()
+	end,
+})
+
+local Button = Tab:CreateButton({
+	Name = "Red Circle Auto Parry",
+	Callback = function()
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/UltraStuff/scripts2/main/bladered")))()
+	end,
+})
+
+
+local Button = Tab:CreateButton({
+	Name = "Nebula Hub",
+	Callback = function()
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/UltraStuff/scripts2/main/bladelua")))()
+	end,
+})
+
+local Button = Tab:CreateButton({
+	Name = "More Coming Soon!"
+})
